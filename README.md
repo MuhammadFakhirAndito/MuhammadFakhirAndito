@@ -42,7 +42,7 @@
 <!-- GitHub Analytics -->
 <div align="center">
   <a href="https://github.com/MuhammadFakhirAndito">
-    <img src="https://raw.githubusercontent.com/MuhammadFakhirAndito/MuhammadFakhirAndito/analytics-output/analytics.svg" width="100%" alt="02 GitHub Analytics and Contribution Graph" />
+    <img src="https://raw.githubusercontent.com/MuhammadFakhirAndito/MuhammadFakhirAndito/analytics-output/analytics.svg" width="100%" alt="02 GitHub Analytics" />
   </a>
 </div>
 
@@ -52,14 +52,7 @@
 
 <!-- Snake Contribution Graph -->
 <div align="center">
-  <img src="assets/section-activity.svg" width="100%" alt="03 Contribution Activity" />
-
-  <br /><br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MuhammadFakhirAndito/MuhammadFakhirAndito/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MuhammadFakhirAndito/MuhammadFakhirAndito/output/github-snake.svg" />
-    <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/MuhammadFakhirAndito/MuhammadFakhirAndito/output/github-snake-dark.svg" />
-  </picture>
+  <img src="https://raw.githubusercontent.com/MuhammadFakhirAndito/MuhammadFakhirAndito/output/github-snake-dark.svg" width="100%" alt="03 Contribution Activity Snake" />
 </div>
 
 <br />

@@ -238,32 +238,9 @@ function buildSvg(data) {
     })
     .join("");
 
-  // Contribution heatmap (up to 52 weeks x 7 days)
-  const numWeeks = data.weeks.length;
-  const cell = 11;
-  const stepX = 14.8;
-  const stepY = 13.8;
-  const gridW = numWeeks * stepX - (stepX - cell);
-  const startX = 28 + (844 - gridW) / 2;
-  const startY = 326;
-
-  const heatmapCells = [];
-  for (let w = 0; w < numWeeks; w++) {
-    const days = data.weeks[w].contributionDays;
-    for (let d = 0; d < days.length; d++) {
-      const day = days[d];
-      const fill = LEVEL_COLORS[day.contributionLevel] || LEVEL_COLORS.NONE;
-      const cx = (startX + w * stepX).toFixed(1);
-      const cy = (startY + d * stepY).toFixed(1);
-      heatmapCells.push(
-        `<rect x="${cx}" y="${cy}" width="${cell}" height="${cell}" rx="2.5" fill="${fill}" />`
-      );
-    }
-  }
-
-  return `<svg width="900" height="456" viewBox="0 0 900 456" fill="none" xmlns="http://www.w3.org/2000/svg">
+  return `<svg width="900" height="300" viewBox="0 0 900 300" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="456" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="300" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#061318" />
       <stop offset="55%" stop-color="#091E26" />
       <stop offset="100%" stop-color="#06151B" />
@@ -274,18 +251,18 @@ function buildSvg(data) {
       <stop offset="100%" stop-color="#22D3EE" />
     </linearGradient>
 
-    <linearGradient id="borderGrad" x1="0" y1="0" x2="900" y2="456" gradientUnits="userSpaceOnUse">
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="900" y2="300" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#2EE59D" stop-opacity="0.55" />
       <stop offset="50%" stop-color="#143A47" stop-opacity="0.85" />
       <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.55" />
     </linearGradient>
 
-    <radialGradient id="glowMint" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(160 110) rotate(25) scale(360 220)">
+    <radialGradient id="glowMint" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(160 80) rotate(25) scale(340 180)">
       <stop offset="0%" stop-color="#2EE59D" stop-opacity="0.12" />
       <stop offset="100%" stop-color="#2EE59D" stop-opacity="0" />
     </radialGradient>
 
-    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 360) rotate(-20) scale(360 220)">
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 240) rotate(-20) scale(340 180)">
       <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.14" />
       <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
     </radialGradient>
@@ -295,7 +272,7 @@ function buildSvg(data) {
     </pattern>
 
     <clipPath id="panelClip">
-      <rect x="1" y="1" width="898" height="454" rx="16" />
+      <rect x="1" y="1" width="898" height="298" rx="16" />
     </clipPath>
 
     <clipPath id="langBarClip">
@@ -311,19 +288,19 @@ function buildSvg(data) {
 
   <!-- Main Panel Background -->
   <g clip-path="url(#panelClip)">
-    <rect width="900" height="456" fill="url(#bgGrad)" />
-    <rect width="900" height="456" fill="url(#grid)" />
-    <rect width="900" height="456" fill="url(#glowMint)" />
-    <rect width="900" height="456" fill="url(#glowCyan)" />
+    <rect width="900" height="300" fill="url(#bgGrad)" />
+    <rect width="900" height="300" fill="url(#grid)" />
+    <rect width="900" height="300" fill="url(#glowMint)" />
+    <rect width="900" height="300" fill="url(#glowCyan)" />
     <rect x="28" y="0" width="160" height="3" rx="1.5" fill="url(#accentGrad)" />
   </g>
-  <rect x="1" y="1" width="898" height="454" rx="16" stroke="url(#borderGrad)" stroke-width="1.5" />
+  <rect x="1" y="1" width="898" height="298" rx="16" stroke="url(#borderGrad)" stroke-width="1.5" />
 
   <!-- Header Row -->
   <rect x="28" y="24" width="44" height="30" rx="7" fill="#0D2730" stroke="#164E63" />
   <text x="50" y="43.5" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#2EE59D">02</text>
   <text x="86" y="37" class="sans" font-size="19" font-weight="700" fill="#E6F7F5" letter-spacing="0.4">GITHUB ANALYTICS</text>
-  <text x="86" y="56" class="mono" font-size="12" fill="#7AA8B5">Live stats, top languages &amp; contribution graph</text>
+  <text x="86" y="56" class="mono" font-size="12" fill="#7AA8B5">Live stats, coding streak &amp; top languages</text>
 
   <!-- Decorative Header Bar Chart -->
   <rect x="802" y="42" width="8" height="14" rx="2" fill="#143A47" />
@@ -367,26 +344,6 @@ function buildSvg(data) {
     ${langSegments}
   </g>
   ${langLegend}
-
-  <!-- ================= CONTRIBUTION GRAPH ================= -->
-  <rect x="28" y="290" width="844" height="142" rx="12" fill="#07181E" fill-opacity="0.9" stroke="#143A47" />
-  <text x="44" y="313" class="sub-label" fill="#2EE59D">CONTRIBUTION GRAPH (52 WEEKS)</text>
-
-  <!-- Heatmap Legend -->
-  <g transform="translate(718, 303)">
-    <text x="0" y="9" class="mono" font-size="10.5" fill="#7AA8B5">Less</text>
-    <rect x="34" y="0" width="10" height="10" rx="2.5" fill="#0B2128" />
-    <rect x="48" y="0" width="10" height="10" rx="2.5" fill="#115E59" />
-    <rect x="62" y="0" width="10" height="10" rx="2.5" fill="#14B8A6" />
-    <rect x="76" y="0" width="10" height="10" rx="2.5" fill="#2EE59D" />
-    <rect x="90" y="0" width="10" height="10" rx="2.5" fill="#5EEAD4" />
-    <text x="108" y="9" class="mono" font-size="10.5" fill="#7AA8B5">More</text>
-  </g>
-
-  <!-- 52-Week Heatmap Cells -->
-  <g>
-    ${heatmapCells.join("\n    ")}
-  </g>
 </svg>
 `;
 }
