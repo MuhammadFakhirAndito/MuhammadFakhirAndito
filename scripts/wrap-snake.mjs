@@ -1,10 +1,8 @@
 import fs from "node:fs";
+import path from "node:path";
 
-const FILES = process.argv.slice(2);
-const targets =
-  FILES.length > 0
-    ? FILES
-    : ["dist/github-snake-dark.svg", "dist/github-snake.svg"];
+const inputPath = process.argv[2] || "dist/github-snake-dark.svg";
+const outputPath = process.argv[3] || inputPath;
 
 function wrapSnakeSvg(rawSvg) {
   // Remove any XML declaration
@@ -119,13 +117,11 @@ function wrapSnakeSvg(rawSvg) {
 `;
 }
 
-for (const filePath of targets) {
-  if (!fs.existsSync(filePath)) {
-    console.warn(`Skipping missing file: ${filePath}`);
-    continue;
-  }
-  const raw = fs.readFileSync(filePath, "utf8");
-  const wrapped = wrapSnakeSvg(raw);
-  fs.writeFileSync(filePath, wrapped, "utf8");
-  console.log(`Wrapped ${filePath} inside cyber-teal panel.`);
+if (!fs.existsSync(inputPath)) {
+  throw new Error(`Input snake SVG not found: ${inputPath}`);
 }
+const raw = fs.readFileSync(inputPath, "utf8");
+const wrapped = wrapSnakeSvg(raw);
+fs.mkdirSync(path.dirname(outputPath), { recursive: true });
+fs.writeFileSync(outputPath, wrapped, "utf8");
+console.log(`Wrapped ${inputPath} -> ${outputPath} inside cyber-teal panel.`);

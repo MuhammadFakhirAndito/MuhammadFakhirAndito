@@ -52,7 +52,7 @@
 
 <!-- Snake Contribution Graph -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/MuhammadFakhirAndito/MuhammadFakhirAndito/output/github-snake-dark.svg?v=2" width="100%" alt="03 Contribution Activity Snake" />
+  <img src="https://raw.githubusercontent.com/MuhammadFakhirAndito/MuhammadFakhirAndito/output/github-snake-dark.svg?v=3" width="100%" alt="03 Contribution Activity Snake" />
 </div>
 
 <br />

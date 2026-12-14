@@ -33,12 +33,12 @@ jobs:
             dist/github-snake-dark.svg?palette=github-dark&color_snake=#2EE59D&color_dots=#0D232A,#115E59,#14B8A6,#2EE59D,#5EEAD4
 
       - name: Wrap Snake SVG inside Cyber-Teal Panel
-        run: node scripts/wrap-snake.mjs dist/github-snake-dark.svg
+        run: node scripts/wrap-snake.mjs dist/github-snake-dark.svg dist-wrapped/github-snake-dark.svg
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
-          build_dir: dist
+          build_dir: dist-wrapped
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
