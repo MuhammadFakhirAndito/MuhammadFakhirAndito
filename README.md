@@ -41,24 +41,9 @@
 
 <!-- GitHub Analytics -->
 <div align="center">
-  <img src="assets/section-stats.svg" width="100%" alt="02 GitHub Analytics" />
-
-  <br /><br />
-
-  <p>
-    <a href="https://github.com/MuhammadFakhirAndito">
-      <img height="165" src="https://raw.githubusercontent.com/MuhammadFakhirAndito/MuhammadFakhirAndito/stats-output/stats.svg" alt="GitHub Stats" />
-    </a>
-    <a href="https://github.com/MuhammadFakhirAndito">
-      <img height="165" src="https://raw.githubusercontent.com/MuhammadFakhirAndito/MuhammadFakhirAndito/languages-output/languages.svg" alt="Top Languages" />
-    </a>
-  </p>
-
-  <p>
-    <a href="https://github.com/MuhammadFakhirAndito">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=MuhammadFakhirAndito&background=07161B&border=143A47&stroke=143A47&ring=2EE59D&fire=22D3EE&currStreakNum=E6F7F5&sideNums=E6F7F5&currStreakLabel=2EE59D&sideLabels=7AA8B5&dates=527A87" alt="GitHub Streak" />
-    </a>
-  </p>
+  <a href="https://github.com/MuhammadFakhirAndito">
+    <img src="https://raw.githubusercontent.com/MuhammadFakhirAndito/MuhammadFakhirAndito/analytics-output/analytics.svg" width="100%" alt="02 GitHub Analytics and Contribution Graph" />
+  </a>
 </div>
 
 <div align="center">
