@@ -8,22 +8,6 @@
 <!-- Hero & Intro -->
 <div align="center">
   <img src="assets/hero.svg" width="100%" alt="Hi there, I'm Dito" />
-
-  <br /><br />
-
-  <!-- Social Links & Profile Views -->
-  <p>
-    <a href="https://www.linkedin.com/in/muhammad-fakhir-andito-58463b387/" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-07161B?style=for-the-badge&logo=linkedin&logoColor=2EE59D" alt="LinkedIn" />
-    </a>
-    <a href="https://instagram.com/an_dito_" target="_blank">
-      <img src="https://img.shields.io/badge/Instagram-07161B?style=for-the-badge&logo=instagram&logoColor=2EE59D" alt="Instagram" />
-    </a>
-    <a href="mailto:indraandito@gmail.com">
-      <img src="https://img.shields.io/badge/Email-07161B?style=for-the-badge&logo=gmail&logoColor=2EE59D" alt="Gmail" />
-    </a>
-    <img src="https://komarev.com/ghpvc/?username=MuhammadFakhirAndito&style=for-the-badge&color=2EE59D&label=VIEWS&labelColor=07161B" alt="Profile Views" />
-  </p>
 </div>
 
 <div align="center">
@@ -60,4 +44,20 @@
 <!-- Footer -->
 <div align="center">
   <img src="assets/footer.svg" width="100%" alt="Footer" />
+</div>
+
+<br />
+
+<!-- Social Links & Profile Views -->
+<div align="center">
+  <a href="https://www.linkedin.com/in/muhammad-fakhir-andito-58463b387/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-07161B?style=for-the-badge&logo=linkedin&logoColor=2EE59D" alt="LinkedIn" />
+  </a>
+  <a href="https://instagram.com/an_dito_" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-07161B?style=for-the-badge&logo=instagram&logoColor=2EE59D" alt="Instagram" />
+  </a>
+  <a href="mailto:indraandito@gmail.com">
+    <img src="https://img.shields.io/badge/Email-07161B?style=for-the-badge&logo=gmail&logoColor=2EE59D" alt="Gmail" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=MuhammadFakhirAndito&style=for-the-badge&color=2EE59D&label=VIEWS&labelColor=07161B" alt="Profile Views" />
 </div>
