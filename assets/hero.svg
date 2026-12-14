@@ -1,0 +1,153 @@
+<svg width="900" height="250" viewBox="0 0 900 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#061318" />
+      <stop offset="55%" stop-color="#091E26" />
+      <stop offset="100%" stop-color="#06151B" />
+    </linearGradient>
+
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2EE59D" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="900" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2EE59D" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#143A47" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.55" />
+    </linearGradient>
+
+    <radialGradient id="glowMint" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 60) rotate(35) scale(340 200)">
+      <stop offset="0%" stop-color="#2EE59D" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#2EE59D" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 190) rotate(-20) scale(300 180)">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#164E63" stroke-width="0.6" stroke-opacity="0.28" />
+    </pattern>
+
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="898" height="248" rx="16" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .sans {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    .pulse-dot {
+      animation: pulse 2.2s ease-in-out infinite;
+    }
+    .pulse-node-1 {
+      animation: pulse 3.2s ease-in-out infinite;
+    }
+    .pulse-node-2 {
+      animation: pulse 4.1s ease-in-out 0.8s infinite;
+    }
+    .net-group {
+      animation: floatSlow 6s ease-in-out infinite;
+    }
+  </style>
+
+  <!-- Card Background -->
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="900" height="250" fill="url(#bgGrad)" />
+    <rect x="0" y="0" width="900" height="250" fill="url(#grid)" />
+    <rect x="0" y="0" width="900" height="250" fill="url(#glowMint)" />
+    <rect x="0" y="0" width="900" height="250" fill="url(#glowCyan)" />
+
+    <!-- Subtle Binary Stream Decoration -->
+    <g class="mono" fill="#2EE59D" fill-opacity="0.09" font-size="11">
+      <text x="580" y="42">01001000 01101001 00100001</text>
+      <text x="620" y="64">10110010 01010100 01101111</text>
+      <text x="560" y="218">01100011 01101111 01100100 01100101</text>
+    </g>
+
+    <!-- Decorative Network Constellation (matching header.gif vibe) -->
+    <g class="net-group">
+      <g stroke="#22D3EE" stroke-opacity="0.28" stroke-width="1.2">
+        <line x1="715" y1="62" x2="788" y2="95" />
+        <line x1="788" y1="95" x2="848" y2="55" />
+        <line x1="788" y1="95" x2="835" y2="152" />
+        <line x1="715" y1="62" x2="735" y2="148" />
+        <line x1="735" y1="148" x2="788" y2="95" />
+        <line x1="735" y1="148" x2="835" y2="152" />
+        <line x1="735" y1="148" x2="778" y2="205" />
+        <line x1="835" y1="152" x2="778" y2="205" />
+        <line x1="665" y1="112" x2="715" y2="62" />
+        <line x1="665" y1="112" x2="735" y2="148" />
+      </g>
+      <circle cx="715" cy="62" r="5" fill="#2EE59D" filter="url(#softGlow)" class="pulse-node-1" />
+      <circle cx="788" cy="95" r="6.5" fill="#22D3EE" filter="url(#softGlow)" />
+      <circle cx="848" cy="55" r="4" fill="#5EEAD4" />
+      <circle cx="835" cy="152" r="5.5" fill="#2EE59D" filter="url(#softGlow)" class="pulse-node-2" />
+      <circle cx="735" cy="148" r="5" fill="#FDBA74" filter="url(#softGlow)" />
+      <circle cx="778" cy="205" r="4.5" fill="#22D3EE" />
+      <circle cx="665" cy="112" r="3.5" fill="#5EEAD4" fill-opacity="0.8" />
+    </g>
+
+    <!-- Top Accent Bar -->
+    <rect x="44" y="0" width="180" height="3" rx="1.5" fill="url(#accentGrad)" />
+  </g>
+
+  <!-- Card Border -->
+  <rect x="1" y="1" width="898" height="248" rx="16" stroke="url(#borderGrad)" stroke-width="1.5" />
+
+  <!-- Status Pill -->
+  <g transform="translate(44, 34)">
+    <rect x="0" y="0" width="292" height="28" rx="14" fill="#0D2730" stroke="#164E63" stroke-width="1" />
+    <circle cx="16" cy="14" r="4.5" fill="#2EE59D" filter="url(#softGlow)" class="pulse-dot" />
+    <text x="30" y="18.5" class="mono" font-size="12" fill="#9EEAD5" letter-spacing="0.4">~/muhammad-fakhir-andito</text>
+  </g>
+
+  <!-- Main Heading -->
+  <text x="44" y="114" class="sans" font-size="38" font-weight="800" fill="#E6F7F5" letter-spacing="-0.5">
+    Hi there, I'm <tspan fill="url(#accentGrad)">Dito</tspan>
+  </text>
+
+  <!-- Role Tagline -->
+  <text x="44" y="148" class="mono" font-size="15.5" font-weight="600" fill="#2EE59D">
+    &gt; Tech Enthusiast &amp; Full-Stack Builder
+  </text>
+
+  <!-- Bio -->
+  <text x="44" y="182" class="sans" font-size="15" fill="#94BAC4">
+    Turning ideas into real-world applications &amp; exploring creative digital projects.
+  </text>
+
+  <!-- Bottom Tags -->
+  <g transform="translate(44, 204)" class="mono" font-size="11.5">
+    <rect x="0" y="0" width="108" height="24" rx="6" fill="#0B222A" stroke="#143A47" />
+    <text x="14" y="16" fill="#5EEAD4">#FullStack</text>
+
+    <rect x="118" y="0" width="102" height="24" rx="6" fill="#0B222A" stroke="#143A47" />
+    <text x="132" y="16" fill="#22D3EE">#WebDev</text>
+
+    <rect x="230" y="0" width="136" height="24" rx="6" fill="#0B222A" stroke="#143A47" />
+    <text x="244" y="16" fill="#9EEAD5">#CreativeTech</text>
+  </g>
+</svg>

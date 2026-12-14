@@ -7,11 +7,9 @@
 
 <!-- Hero & Intro -->
 <div align="center">
-  <h1>Hi there, I'm Dito 👋</h1>
-  <p>
-    <strong>Tech Enthusiast & Full-Stack Builder</strong><br />
-    Turning ideas into real-world applications & exploring creative digital projects.
-  </p>
+  <img src="assets/hero.svg" width="100%" alt="Hi there, I'm Dito" />
+
+  <br /><br />
 
   <!-- Social Links & Profile Views -->
   <p>
@@ -28,7 +26,9 @@
   </p>
 </div>
 
----
+<div align="center">
+  <img src="assets/divider.svg" width="100%" alt="Divider" />
+</div>
 
 <!-- Tech Stack -->
 <div align="center">
@@ -62,7 +62,9 @@
   </table>
 </div>
 
-<br />
+<div align="center">
+  <img src="assets/divider.svg" width="100%" alt="Divider" />
+</div>
 
 <!-- GitHub Analytics -->
 <div align="center">
@@ -84,7 +86,9 @@
   </p>
 </div>
 
-<br />
+<div align="center">
+  <img src="assets/divider.svg" width="100%" alt="Divider" />
+</div>
 
 <!-- Snake Contribution Graph -->
 <div align="center">
