@@ -1,6 +1,6 @@
 <!-- Header -->
 <div align="center">
-  <img src="header.gif" width="100%" alt="Header" />
+  <img src="assets/header.svg" width="100%" alt="Header" />
 </div>
 
 <br />
@@ -59,5 +59,5 @@
 
 <!-- Footer -->
 <div align="center">
-  <img src="footer.gif" width="100%" alt="Footer" />
+  <img src="assets/footer.svg" width="100%" alt="Footer" />
 </div>

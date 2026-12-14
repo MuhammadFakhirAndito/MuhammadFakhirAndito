@@ -1,0 +1,104 @@
+<svg width="900" height="130" viewBox="0 0 900 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ftrBg" x1="0" y1="0" x2="900" y2="130" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#051015" />
+      <stop offset="50%" stop-color="#091F27" />
+      <stop offset="100%" stop-color="#06141A" />
+    </linearGradient>
+
+    <linearGradient id="ftrBorder" x1="0" y1="0" x2="900" y2="130" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#143A47" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#2EE59D" stop-opacity="0.55" />
+    </linearGradient>
+
+    <linearGradient id="ftrAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#2EE59D" />
+    </linearGradient>
+
+    <linearGradient id="ftrWave1" x1="0" y1="0" x2="0" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2EE59D" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#061318" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="ftrWave2" x1="0" y1="0" x2="0" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#061318" stop-opacity="0" />
+    </linearGradient>
+
+    <pattern id="ftrGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#164E63" stroke-width="0.55" stroke-opacity="0.26" />
+    </pattern>
+
+    <filter id="ftrGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="ftrClip">
+      <rect x="1" y="1" width="898" height="128" rx="16" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    @keyframes fWaveLeft {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-900px); }
+    }
+    @keyframes fWaveRight {
+      0% { transform: translateX(-900px); }
+      100% { transform: translateX(0px); }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+    .fw1 { animation: fWaveRight 12s linear infinite; }
+    .fw2 { animation: fWaveLeft 16s linear infinite; }
+    .fp { animation: pulse 2.6s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#ftrClip)">
+    <rect width="900" height="130" fill="url(#ftrBg)" />
+    <rect width="900" height="130" fill="url(#ftrGrid)" />
+
+    <!-- Mirrored Top Flowing Waves -->
+    <g class="fw2">
+      <path d="M 0 0 L 1800 0 L 1800 34 Q 1575 62 1350 34 T 900 34 T 450 34 T 0 34 Z" fill="url(#ftrWave2)" />
+      <path d="M 0 34 Q 225 6 450 34 T 900 34 T 1350 34 T 1800 34" stroke="#22D3EE" stroke-opacity="0.35" stroke-width="1.3" fill="none" />
+    </g>
+
+    <g class="fw1">
+      <path d="M 0 0 L 1800 0 L 1800 26 Q 1575 4 1350 26 T 900 26 T 450 26 T 0 26 Z" fill="url(#ftrWave1)" />
+      <path d="M 0 26 Q 225 48 450 26 T 900 26 T 1350 26 T 1800 26" stroke="#2EE59D" stroke-opacity="0.5" stroke-width="1.5" fill="none" />
+    </g>
+
+    <!-- Corner Glow Nodes -->
+    <circle cx="52" cy="86" r="3.5" fill="#2EE59D" filter="url(#ftrGlow)" class="fp" />
+    <circle cx="80" cy="100" r="2.5" fill="#22D3EE" fill-opacity="0.8" />
+    <line x1="52" y1="86" x2="80" y2="100" stroke="#2EE59D" stroke-opacity="0.3" stroke-width="1" />
+
+    <circle cx="848" cy="86" r="3.5" fill="#22D3EE" filter="url(#ftrGlow)" class="fp" />
+    <circle cx="820" cy="100" r="2.5" fill="#2EE59D" fill-opacity="0.8" />
+    <line x1="848" y1="86" x2="820" y2="100" stroke="#22D3EE" stroke-opacity="0.3" stroke-width="1" />
+
+    <!-- Bottom Center Accent Bar -->
+    <rect x="350" y="127" width="200" height="3" rx="1.5" fill="url(#ftrAccent)" />
+  </g>
+
+  <rect x="1" y="1" width="898" height="128" rx="16" stroke="url(#ftrBorder)" stroke-width="1.5" />
+
+  <!-- Footer Text -->
+  <text x="450" y="74" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#E6F7F5" letter-spacing="0.6">
+    Thanks for visiting!
+  </text>
+  <text x="450" y="98" text-anchor="middle" class="mono" font-size="12" fill="#7AA8B5">
+    Let's build something cool together  •  <tspan fill="#2EE59D">@MuhammadFakhirAndito</tspan>
+  </text>
+</svg>

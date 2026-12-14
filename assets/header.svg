@@ -1,0 +1,157 @@
+<svg width="900" height="190" viewBox="0 0 900 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="hdrBg" x1="0" y1="0" x2="900" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#051015" />
+      <stop offset="50%" stop-color="#091F27" />
+      <stop offset="100%" stop-color="#06141A" />
+    </linearGradient>
+
+    <linearGradient id="hdrBorder" x1="0" y1="0" x2="900" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2EE59D" stop-opacity="0.6" />
+      <stop offset="50%" stop-color="#143A47" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.6" />
+    </linearGradient>
+
+    <linearGradient id="hdrAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2EE59D" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+
+    <linearGradient id="waveFill1" x1="0" y1="100" x2="0" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2EE59D" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#061318" stop-opacity="0.02" />
+    </linearGradient>
+
+    <linearGradient id="waveFill2" x1="0" y1="110" x2="0" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#061318" stop-opacity="0.02" />
+    </linearGradient>
+
+    <radialGradient id="hdrGlowL" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(150 50) rotate(20) scale(280 140)">
+      <stop offset="0%" stop-color="#2EE59D" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#2EE59D" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="hdrGlowR" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(750 140) rotate(-15) scale(280 140)">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="hdrGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#164E63" stroke-width="0.55" stroke-opacity="0.28" />
+    </pattern>
+
+    <filter id="hdrGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="hdrClip">
+      <rect x="1" y="1" width="898" height="188" rx="16" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    @keyframes waveLeft {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-900px); }
+    }
+    @keyframes waveRight {
+      0% { transform: translateX(-900px); }
+      100% { transform: translateX(0px); }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+    @keyframes drift {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    .w1 { animation: waveLeft 11s linear infinite; }
+    .w2 { animation: waveRight 15s linear infinite; }
+    .w3 { animation: waveLeft 8s linear infinite; }
+    .p1 { animation: pulse 2.4s ease-in-out infinite; }
+    .p2 { animation: pulse 3.4s ease-in-out 0.9s infinite; }
+    .drift { animation: drift 5.5s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#hdrClip)">
+    <!-- Background -->
+    <rect width="900" height="190" fill="url(#hdrBg)" />
+    <rect width="900" height="190" fill="url(#hdrGrid)" />
+    <rect width="900" height="190" fill="url(#hdrGlowL)" />
+    <rect width="900" height="190" fill="url(#hdrGlowR)" />
+
+    <!-- Flowing Wave Layer 2 (Back Cyan) -->
+    <g class="w2">
+      <path d="M 0 138 Q 225 102 450 138 T 900 138 T 1350 138 T 1800 138 L 1800 190 L 0 190 Z" fill="url(#waveFill2)" />
+      <path d="M 0 138 Q 225 102 450 138 T 900 138 T 1350 138 T 1800 138" stroke="#22D3EE" stroke-opacity="0.38" stroke-width="1.4" fill="none" />
+    </g>
+
+    <!-- Flowing Wave Layer 1 (Mid Mint) -->
+    <g class="w1">
+      <path d="M 0 148 Q 225 180 450 148 T 900 148 T 1350 148 T 1800 148 L 1800 190 L 0 190 Z" fill="url(#waveFill1)" />
+      <path d="M 0 148 Q 225 180 450 148 T 900 148 T 1350 148 T 1800 148" stroke="#2EE59D" stroke-opacity="0.55" stroke-width="1.6" fill="none" />
+    </g>
+
+    <!-- Flowing Wave Layer 3 (Front Highlight) -->
+    <g class="w3">
+      <path d="M 0 162 Q 225 138 450 162 T 900 162 T 1350 162 T 1800 162" stroke="#5EEAD4" stroke-opacity="0.45" stroke-width="1.2" fill="none" />
+    </g>
+
+    <!-- Left Constellation Nodes -->
+    <g class="drift">
+      <g stroke="#2EE59D" stroke-opacity="0.28" stroke-width="1.1">
+        <line x1="56" y1="44" x2="112" y2="78" />
+        <line x1="112" y1="78" x2="72" y2="118" />
+        <line x1="112" y1="78" x2="164" y2="52" />
+        <line x1="56" y1="44" x2="164" y2="52" />
+      </g>
+      <circle cx="56" cy="44" r="4" fill="#2EE59D" filter="url(#hdrGlow)" class="p1" />
+      <circle cx="112" cy="78" r="5" fill="#22D3EE" filter="url(#hdrGlow)" />
+      <circle cx="72" cy="118" r="3.5" fill="#FDBA74" filter="url(#hdrGlow)" />
+      <circle cx="164" cy="52" r="3" fill="#5EEAD4" class="p2" />
+    </g>
+
+    <!-- Right Constellation Nodes -->
+    <g class="drift">
+      <g stroke="#22D3EE" stroke-opacity="0.28" stroke-width="1.1">
+        <line x1="844" y1="46" x2="788" y2="82" />
+        <line x1="788" y1="82" x2="826" y2="122" />
+        <line x1="788" y1="82" x2="736" y2="54" />
+        <line x1="844" y1="46" x2="736" y2="54" />
+      </g>
+      <circle cx="844" cy="46" r="4" fill="#22D3EE" filter="url(#hdrGlow)" class="p2" />
+      <circle cx="788" cy="82" r="5" fill="#2EE59D" filter="url(#hdrGlow)" />
+      <circle cx="826" cy="122" r="3.5" fill="#5EEAD4" />
+      <circle cx="736" cy="54" r="3" fill="#2EE59D" class="p1" />
+    </g>
+
+    <!-- Top Center Accent Bar -->
+    <rect x="350" y="0" width="200" height="3" rx="1.5" fill="url(#hdrAccent)" />
+  </g>
+
+  <!-- Border -->
+  <rect x="1" y="1" width="898" height="188" rx="16" stroke="url(#hdrBorder)" stroke-width="1.5" />
+
+  <!-- Centered Content -->
+  <g transform="translate(450, 44)">
+    <rect x="-86" y="-14" width="172" height="24" rx="12" fill="#0D2730" stroke="#164E63" />
+    <circle cx="-68" cy="-2" r="3.5" fill="#2EE59D" filter="url(#hdrGlow)" class="p1" />
+    <text x="6" y="2" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#9EEAD5" letter-spacing="1.4">SYSTEM // ONLINE</text>
+  </g>
+
+  <text x="450" y="96" text-anchor="middle" class="sans" font-size="30" font-weight="800" fill="#E6F7F5" letter-spacing="3.5">
+    MUHAMMAD FAKHIR <tspan fill="url(#hdrAccent)">ANDITO</tspan>
+  </text>
+
+  <text x="450" y="122" text-anchor="middle" class="mono" font-size="12.5" fill="#7AA8B5" letter-spacing="2.8">
+    CODE  •  DESIGN  •  BUILD
+  </text>
+</svg>
