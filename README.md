@@ -5,68 +5,95 @@
 
 <br />
 
-<!-- Intro Section -->
+<!-- Hero & Intro -->
 <div align="center">
-  <h2>🚀 Hi there, I'm Dito!</h2>
-  <p>Welcome to my space! I’m a tech enthusiast who loves turning ideas into real-world applications. When I'm not coding, you'll probably find me exploring creative digital projects. Feel free to check out my work or hit me up!</p>
-</div>
+  <h1>Hi there, I'm Dito 👋</h1>
+  <p>
+    <strong>Tech Enthusiast & Full-Stack Builder</strong><br />
+    Turning ideas into real-world applications & exploring creative digital projects.
+  </p>
 
-<br />
-<div align="center">
-  <h3>📫 Connect with Me</h3>
-
-  <!-- Instagram -->
-  <a href="https://instagram.com/an_dito_" target="_blank">
-    <img src="https://skillicons.dev/icons?i=instagram&theme=dark" alt="Instagram" />
-  </a>
-  
-  <!-- LinkedIn -->
-  <a href="https://www.linkedin.com/in/muhammad-fakhir-andito-58463b387/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="LinkedIn" />
-  </a>
-
-  <!-- Gmail -->
-  <a href="mailto:indraandito@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail&theme=dark" alt="Gmail" />
-  </a>
-<p align="center">
-    <img src="https://komarev.com/ghpvc/?username=MuhammadFakhirAndito&style=for-the-badge&color=0070F3&label=PROFILE+VIEWS&labelColor=282a36" alt="Profile Views" />
+  <!-- Social Links & Profile Views -->
+  <p>
+    <a href="https://www.linkedin.com/in/muhammad-fakhir-andito-58463b387/" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-07161B?style=for-the-badge&logo=linkedin&logoColor=2EE59D" alt="LinkedIn" />
+    </a>
+    <a href="https://instagram.com/an_dito_" target="_blank">
+      <img src="https://img.shields.io/badge/Instagram-07161B?style=for-the-badge&logo=instagram&logoColor=2EE59D" alt="Instagram" />
+    </a>
+    <a href="mailto:indraandito@gmail.com">
+      <img src="https://img.shields.io/badge/Email-07161B?style=for-the-badge&logo=gmail&logoColor=2EE59D" alt="Gmail" />
+    </a>
+    <img src="https://komarev.com/ghpvc/?username=MuhammadFakhirAndito&style=for-the-badge&color=2EE59D&label=VIEWS&labelColor=07161B" alt="Profile Views" />
   </p>
 </div>
 
-
-<br />
+---
 
 <!-- Tech Stack -->
 <div align="center">
-  <h3>💻 Tech Stack</h3>
-  <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,laravel,postgres,tailwind,docker,git,vscode,figma,cpp,python,php,redux,html,css,sass&theme=dark&perline=10" alt="Tech Stack" />
-  </a>
-</p>
+  <h2>💻 Tech Stack</h2>
+
+  <table>
+    <tr>
+      <td align="center"><strong>Languages</strong></td>
+      <td align="left">
+        <img src="https://skillicons.dev/icons?i=ts,js,python,php,cpp&theme=dark" alt="Languages" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center"><strong>Frontend</strong></td>
+      <td align="left">
+        <img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,html,css,sass&theme=dark" alt="Frontend" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center"><strong>Backend & DB</strong></td>
+      <td align="left">
+        <img src="https://skillicons.dev/icons?i=nodejs,express,laravel,postgres&theme=dark" alt="Backend and Database" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center"><strong>Tools & Design</strong></td>
+      <td align="left">
+        <img src="https://skillicons.dev/icons?i=docker,git,vscode,figma&theme=dark" alt="Tools and Design" />
+      </td>
+    </tr>
+  </table>
 </div>
 
 <br />
 
-<!-- GitHub Stats & Languages -->
-<p align="center">
-  <a href="https://github.com/MuhammadFakhirAndito">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=MuhammadFakhirAndito&background=000000&border=333333&stroke=333333&ring=0070F3&fire=0070F3&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=0070F3&sideLabels=888888&dates=555555" alt="GitHub Streak" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/MuhammadFakhirAndito">
-    <img height="180em" src="https://raw.githubusercontent.com/MuhammadFakhirAndito/MuhammadFakhirAndito/languages-output/languages.svg" alt="Languages Graph" />
-  </a>
-</p>
+<!-- GitHub Analytics -->
+<div align="center">
+  <h2>📊 GitHub Stats</h2>
+
+  <p>
+    <a href="https://github.com/MuhammadFakhirAndito">
+      <img height="165" src="https://raw.githubusercontent.com/MuhammadFakhirAndito/MuhammadFakhirAndito/stats-output/stats.svg" alt="GitHub Stats" />
+    </a>
+    <a href="https://github.com/MuhammadFakhirAndito">
+      <img height="165" src="https://raw.githubusercontent.com/MuhammadFakhirAndito/MuhammadFakhirAndito/languages-output/languages.svg" alt="Top Languages" />
+    </a>
+  </p>
+
+  <p>
+    <a href="https://github.com/MuhammadFakhirAndito">
+      <img src="https://github-readme-streak-stats.herokuapp.com/?user=MuhammadFakhirAndito&background=07161B&border=143A47&stroke=143A47&ring=2EE59D&fire=22D3EE&currStreakNum=E6F7F5&sideNums=E6F7F5&currStreakLabel=2EE59D&sideLabels=7AA8B5&dates=527A87" alt="GitHub Streak" />
+    </a>
+  </p>
+</div>
 
 <br />
 
 <!-- Snake Contribution Graph -->
 <div align="center">
-  <h3>🐍 Contribution Graph</h3>
-  <img src="https://raw.githubusercontent.com/MuhammadFakhirAndito/MuhammadFakhirAndito/output/github-snake-dark.svg" alt="Snake Animation" />
+  <h2>🐍 Contribution Activity</h2>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MuhammadFakhirAndito/MuhammadFakhirAndito/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MuhammadFakhirAndito/MuhammadFakhirAndito/output/github-snake.svg" />
+    <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/MuhammadFakhirAndito/MuhammadFakhirAndito/output/github-snake-dark.svg" />
+  </picture>
 </div>
 
 <br />
