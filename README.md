@@ -42,7 +42,7 @@
 <!-- GitHub Analytics -->
 <div align="center">
   <a href="https://github.com/MuhammadFakhirAndito">
-    <img src="https://raw.githubusercontent.com/MuhammadFakhirAndito/MuhammadFakhirAndito/analytics-output/analytics.svg" width="100%" alt="02 GitHub Analytics" />
+    <img src="https://raw.githubusercontent.com/MuhammadFakhirAndito/MuhammadFakhirAndito/analytics-output/analytics.svg?v=2" width="100%" alt="02 GitHub Analytics" />
   </a>
 </div>
 
@@ -52,7 +52,7 @@
 
 <!-- Snake Contribution Graph -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/MuhammadFakhirAndito/MuhammadFakhirAndito/output/github-snake-dark.svg" width="100%" alt="03 Contribution Activity Snake" />
+  <img src="https://raw.githubusercontent.com/MuhammadFakhirAndito/MuhammadFakhirAndito/output/github-snake-dark.svg?v=2" width="100%" alt="03 Contribution Activity Snake" />
 </div>
 
 <br />
